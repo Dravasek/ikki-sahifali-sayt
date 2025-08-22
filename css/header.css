@@ -1,0 +1,14 @@
+.header-list-div{
+    display: flex;
+    gap: 418px;
+    align-items: center;
+    margin: 160px 0;
+    padding-bottom: 252px ;
+    
+}
+
+.header-png{
+    position: absolute;
+    right: 54px;
+    top: 1607px;
+}
